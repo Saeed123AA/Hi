@@ -22,9 +22,12 @@ Early stage. One topic is written. No clinician or scientist has reviewed it yet
 
     python3 tools/screening_calculator.py --rate 0.0071 --sensitivity 0.908 --specificity 0.97
 
-## How this is made
+## Who works on this
 
-[@Saeed123AA](https://github.com/Saeed123AA) runs the project and is not a doctor or scientist. Claude, an AI model, searches the literature and drafts the summaries. See [METHODS.md](METHODS.md).
+- **[@Saeed123AA](https://github.com/Saeed123AA)**: founder and project lead. Not a doctor or scientist.
+- **Claude (AI model by Anthropic)**: research assistant. Helps search the literature and draft the summaries. Not an author or owner of this project.
+
+See [METHODS.md](METHODS.md) for how the work is done.
 
 ## Help wanted
 
